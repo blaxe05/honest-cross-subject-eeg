@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "honest-cross-subject-eeg"
+version = "1.0.0"
+description = "An honest, leak-free benchmark for cross-subject EEG emotion recognition (SEED / SEED-IV)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Muhamad Hafiz Abd Latif", email = "hafizlatif736@gmail.com" },
+    { name = "Nur Syahirah Roslan", email = "syahirahr@utar.edu.my" },
+]
+keywords = ["EEG", "emotion recognition", "domain generalization",
+            "model selection", "reproducibility", "benchmark"]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "scikit-learn>=1.3",
+    "pandas>=2.0",
+    "torch>=2.0",
+    "matplotlib>=3.7",
+    "tqdm>=4.66",
+    "PyYAML>=6.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

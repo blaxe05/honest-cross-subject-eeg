@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or code, please cite the paper."
+title: "In Search of Lost Generalization: An Honest Benchmark for Cross-Subject EEG Emotion Recognition"
+authors:
+  - given-names: "Muhamad Hafiz"
+    family-names: "Abd Latif"
+    affiliation: "Universiti Teknologi PETRONAS, Seri Iskandar, Perak, Malaysia"
+    email: "hafizlatif736@gmail.com"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID
+  - given-names: "Nur Syahirah"
+    family-names: "Roslan"
+    affiliation: "Universiti Tunku Abdul Rahman, Kampar, Perak, Malaysia"
+    email: "syahirahr@utar.edu.my"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add ORCID
+version: 1.0.0
+date-released: 2026-06-01
+license: MIT
+# DOI / journal reference to be added on acceptance:
+# preferred-citation:
+#   type: article
+#   journal: "IEEE Transactions on Affective Computing"
+#   year: 2026

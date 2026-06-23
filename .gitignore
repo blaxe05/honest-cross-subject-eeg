@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.ipynb_checkpoints/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Logs & run artifacts
+*.log
+logs/
+
+# Result caches / outputs (regenerate from scripts)
+cache/
+results/
+*.npz
+*.npy
+*.pkl
+
+# Datasets — never commit licensed SEED/SEED-IV data
+data/SEED/
+data/SEED-IV/
+data/SEED-VII/
+*.mat
+
+# Cloned third-party audit repositories (fetched via audit/fetch_repos.sh)
+audit/repos/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

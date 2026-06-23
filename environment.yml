@@ -1,0 +1,20 @@
+name: honest-eeg
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.24
+  - scipy>=1.10
+  - scikit-learn>=1.3
+  - pandas>=2.0
+  - matplotlib>=3.7
+  - tqdm>=4.66
+  - pyyaml>=6.0
+  - pip
+  # Install PyTorch matching your CUDA toolkit; the paper used torch 2.7.1+cu128.
+  # See https://pytorch.org/get-started/locally/ for the right command, e.g.:
+  #   pip install torch --index-url https://download.pytorch.org/whl/cu128
+  - pip:
+      - torch>=2.0
